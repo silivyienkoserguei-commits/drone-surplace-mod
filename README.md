@@ -90,6 +90,7 @@ le même fichier (`[menu]`, clé `lang` ; codes : `fr`, `en`, `tr`, `de`,
 
 ```
 Drone-surplace-mod/
+├── LICENSE
 ├── README.md
 └── scripts/
     └── drone_leseize/
@@ -110,6 +111,10 @@ Drone-surplace-mod/
   original.
 - Clear all et la protection « tout le monde » engagent des civils : réservés
   au mode histoire / jeu solo.
+
+## Licence
+
+Distribué sous licence **MIT** — voir le fichier [LICENSE](LICENSE).
 
 ## Crédits
 
